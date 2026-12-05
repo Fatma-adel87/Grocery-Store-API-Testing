@@ -10,6 +10,8 @@ The testing covers core API operations for managing products, shopping carts, an
 
 Grocery Store API – A RESTful API that provides endpoints for managing grocery store operations.
 
+Base URL: https://simple-grocery-store-api.click
+
 ## Testing Scope
 
 The project covers the following modules:
